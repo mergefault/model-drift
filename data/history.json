@@ -15613,5 +15613,98 @@
       "url": "https://ai.google.dev/gemini-api/docs/models",
       "label": "Google Gemini API"
     }
+  },
+  {
+    "id": "2026-12-10T18:20:21.991Z:google:gemini-transcribe-1:MODEL_ADDED:model",
+    "type": "MODEL_ADDED",
+    "modelId": "google:gemini-transcribe-1",
+    "provider": "google",
+    "field": null,
+    "before": null,
+    "after": {
+      "id": "google:gemini-transcribe-1",
+      "provider": "google",
+      "name": "Gemini Transcribe 1",
+      "family": null,
+      "status": "active",
+      "releasedAt": null,
+      "contextWindow": 1048576,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [
+        "countTokens",
+        "generateContent"
+      ],
+      "availability": [],
+      "pricing": {
+        "currency": "USD",
+        "unit": "million_tokens",
+        "input": null,
+        "cachedInput": null,
+        "output": null,
+        "batchInput": null,
+        "batchOutput": null,
+        "source": null,
+        "observedAt": null
+      },
+      "source": {
+        "url": "https://ai.google.dev/gemini-api/docs/models",
+        "label": "Google Gemini API"
+      }
+    },
+    "occurredAt": "2026-12-10T18:20:21.991Z",
+    "evidence": {
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "label": "Google Gemini API"
+    }
+  },
+  {
+    "id": "2026-12-10T18:20:21.991Z:google:gemini-transcribe-live-1:MODEL_ADDED:model",
+    "type": "MODEL_ADDED",
+    "modelId": "google:gemini-transcribe-live-1",
+    "provider": "google",
+    "field": null,
+    "before": null,
+    "after": {
+      "id": "google:gemini-transcribe-live-1",
+      "provider": "google",
+      "name": "Gemini Transcribe Live 1",
+      "family": null,
+      "status": "active",
+      "releasedAt": null,
+      "contextWindow": 32768,
+      "maxOutputTokens": 8192,
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [
+        "bidiGenerateContent"
+      ],
+      "availability": [],
+      "pricing": {
+        "currency": "USD",
+        "unit": "million_tokens",
+        "input": null,
+        "cachedInput": null,
+        "output": null,
+        "batchInput": null,
+        "batchOutput": null,
+        "source": null,
+        "observedAt": null
+      },
+      "source": {
+        "url": "https://ai.google.dev/gemini-api/docs/models",
+        "label": "Google Gemini API"
+      }
+    },
+    "occurredAt": "2026-12-10T18:20:21.991Z",
+    "evidence": {
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "label": "Google Gemini API"
+    }
   }
 ]
