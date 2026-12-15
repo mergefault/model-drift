@@ -16322,5 +16322,144 @@
       "url": "https://platform.openai.com/docs/models",
       "label": "OpenAI API"
     }
+  },
+  {
+    "id": "2026-12-15T23:13:47.405Z:google:gemini-decision-2:MODEL_ADDED:model",
+    "type": "MODEL_ADDED",
+    "modelId": "google:gemini-decision-2",
+    "provider": "google",
+    "field": null,
+    "before": null,
+    "after": {
+      "id": "google:gemini-decision-2",
+      "provider": "google",
+      "name": "Gemini Decision 2",
+      "family": null,
+      "status": "active",
+      "releasedAt": null,
+      "contextWindow": 262144,
+      "maxOutputTokens": 1,
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [
+        "createDecision"
+      ],
+      "availability": [],
+      "pricing": {
+        "currency": "USD",
+        "unit": "million_tokens",
+        "input": null,
+        "cachedInput": null,
+        "output": null,
+        "batchInput": null,
+        "batchOutput": null,
+        "source": null,
+        "observedAt": null
+      },
+      "source": {
+        "url": "https://ai.google.dev/gemini-api/docs/models",
+        "label": "Google Gemini API"
+      }
+    },
+    "occurredAt": "2026-12-15T23:13:47.405Z",
+    "evidence": {
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "label": "Google Gemini API"
+    }
+  },
+  {
+    "id": "2026-12-15T23:13:47.405Z:google:lyria-4:MODEL_ADDED:model",
+    "type": "MODEL_ADDED",
+    "modelId": "google:lyria-4",
+    "provider": "google",
+    "field": null,
+    "before": null,
+    "after": {
+      "id": "google:lyria-4",
+      "provider": "google",
+      "name": "Lyria 4",
+      "family": null,
+      "status": "active",
+      "releasedAt": null,
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [
+        "countTokens",
+        "generateContent"
+      ],
+      "availability": [],
+      "pricing": {
+        "currency": "USD",
+        "unit": "million_tokens",
+        "input": null,
+        "cachedInput": null,
+        "output": null,
+        "batchInput": null,
+        "batchOutput": null,
+        "source": null,
+        "observedAt": null
+      },
+      "source": {
+        "url": "https://ai.google.dev/gemini-api/docs/models",
+        "label": "Google Gemini API"
+      }
+    },
+    "occurredAt": "2026-12-15T23:13:47.405Z",
+    "evidence": {
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "label": "Google Gemini API"
+    }
+  },
+  {
+    "id": "2026-12-15T23:13:47.405Z:google:lyria-realtime-exp:MODEL_REMOVED:model",
+    "type": "MODEL_REMOVED",
+    "modelId": "google:lyria-realtime-exp",
+    "provider": "google",
+    "field": null,
+    "before": {
+      "id": "google:lyria-realtime-exp",
+      "provider": "google",
+      "name": "Lyria Realtime Experimental",
+      "family": null,
+      "status": "active",
+      "releasedAt": null,
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [
+        "bidiGenerateMusic"
+      ],
+      "availability": [],
+      "pricing": {
+        "currency": "USD",
+        "unit": "million_tokens",
+        "input": null,
+        "cachedInput": null,
+        "output": null,
+        "batchInput": null,
+        "batchOutput": null,
+        "source": null,
+        "observedAt": null
+      },
+      "source": {
+        "url": "https://ai.google.dev/gemini-api/docs/models",
+        "label": "Google Gemini API"
+      }
+    },
+    "after": null,
+    "occurredAt": "2026-12-15T23:13:47.405Z",
+    "evidence": {
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "label": "Google Gemini API"
+    }
   }
 ]
